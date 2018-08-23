@@ -1,3 +1,7 @@
 Welcome to the FVENS wiki!
 
-Please see the [list of TODOs](todolist.md) for things that need to be done.
+TODO List
+---------
+The following are the major things to be done.
+- [Make the code dimension-independent](todo-dimension.md)
+- [Implement MPI parallelism.](todo-mpi.md)
